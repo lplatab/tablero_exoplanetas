@@ -47,8 +47,8 @@ def grafica(fig, clave):
 
 
 def guion(texto):
-    with st.expander("🗒️ Guion para exponer"):
-        st.markdown(texto)
+    """El guion ya no se muestra en la app: está solo en guion.md."""
+    return
 
 
 def nota_simulada():
