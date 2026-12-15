@@ -292,14 +292,14 @@ def fig_periodograma(periodos, potencia, real):
 
 
 ETAPAS = [
-    ("Kepler mide", "≈150.000 estrellas\n2009–2013"),
+    ("Kepler mide", "≈150.000\nestrellas"),
     ("Curva de luz", "brillo vs. tiempo\ncada 30 min"),
     ("TCE", "caída periódica\nsignificativa"),
     ("KOI", "objeto de interés\n9.564 en la tabla"),
     ("Robovetter", "revisión\nautomática"),
     ("Candidato", "1.977 sin\nveredicto"),
-    ("Validación", "vespa / TRICERATOPS\n+ seguimiento"),
-    ("Planeta", "publicación\n2.748 confirmados"),
+    ("Validación", "estadística +\ntelescopio"),
+    ("Planeta", "2.748\nconfirmados"),
 ]
 
 
@@ -320,13 +320,13 @@ def fig_proceso(activa):
             fig.add_annotation(x=x0 + 1.22, y=0.5, ax=x0 + 1.07, ay=0.5, xref="x", yref="y", axref="x", ayref="y",
                                showarrow=True, arrowhead=2, arrowcolor=TENUE)
     # dónde entra este trabajo
-    fig.add_shape(type="rect", x0=5 * 1.25 - 0.4, x1=6 * 1.25 + 1.3, y0=-0.55, y1=-0.12,
+    fig.add_shape(type="rect", x0=5 * 1.25 - 0.05, x1=6 * 1.25 + 1.1, y0=-0.78, y1=-0.12,
                   fillcolor="rgba(105,219,124,0.15)", line=dict(color=VERDE, dash="dot"))
-    fig.add_annotation(x=5.5 * 1.25 + 0.55, y=-0.33, showarrow=False, font=dict(color=VERDE, size=12),
-                       text="aquí entra este trabajo: ordenar candidatos para las 20 noches")
+    fig.add_annotation(x=(5 * 1.25 + 6 * 1.25 + 1.05) / 2, y=-0.45, showarrow=False, font=dict(color=VERDE, size=12),
+                       text="aquí entra este trabajo:<br>ordenar candidatos para las 20 noches")
     fig.update_xaxes(visible=False, range=[-0.1, n * 1.25])
-    fig.update_yaxes(visible=False, range=[-0.65, 1.1])
-    return _estilo(fig, 230)
+    fig.update_yaxes(visible=False, range=[-0.88, 1.1])
+    return _estilo(fig, 260)
 
 
 # ================================================================ 4. impostores
