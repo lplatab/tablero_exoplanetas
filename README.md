@@ -8,7 +8,7 @@ Aprendizaje Automático (Especialización en Estadística, UNAL Manizales, 2026-
 pip install -r requirements.txt
 streamlit run app.py
 ```
-Se abre en el navegador. Para presentar: pantalla completa del navegador (F11) y la barra lateral se puede plegar.
+Se abre en el navegador.
 
 **Navegación:** menú de la barra lateral, botones *Anterior* / *Siguiente* o las teclas **AvPág** y **RePág**
 (las que envía un control de presentaciones). También se puede abrir directamente una diapositiva con `?d=3`
@@ -31,10 +31,10 @@ al final de la dirección (empieza en 0).
 10. Qué sigue y conclusiones.
 
 **Recorrido corto (15 minutos):** el interruptor de la barra lateral, o `?corto=1` en la dirección, deja 8
-diapositivas en el orden que sugirió la coordinación de la especialización: portada, justificación y objetivo, el
-tránsito, los impostores, los datos, predecir, decidir y conclusiones.
+diapositivas en el orden: portada, justificación y objetivo, el tránsito, los impostores, los datos, predecir, 
+decidir y conclusiones.
 
-Cada diapositiva tiene un desplegable **Guion para exponer** con los puntos clave.
+Cada diapositiva tiene un desplegable **Guion para exponer**.
 
 ## Datos
 - Las cifras salen del cuaderno `PL_p04_exoplanetas.ipynb`, del documento del trabajo final y de la formulación
